@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Pulse Japan | 海外AIを日本語で深掘り</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body data-page="home">
+  <div class="ambient"></div>
+  <header class="site-header">
+    <div class="brand">
+      <div class="logo">AI Pulse Japan</div>
+      <div class="tagline">海外のAI動向を、日本語で噛み砕く</div>
+    </div>
+    <nav class="nav">
+      <a href="index.html" class="active">トップ</a>
+      <a href="category.html">カテゴリ</a>
+      <a href="#">保存</a>
+      <a href="#">通知</a>
+    </nav>
+    <div class="header-actions">
+      <button class="ghost" id="toggle-density">密度: 標準</button>
+      <button class="cta">無料で試す</button>
+    </div>
+  </header>
+  <div id="live-toast" class="live-toast" aria-live="polite">
+    <span id="live-text">新着が追加されました</span>
+    <button class="ghost" id="live-view">新着を見る</button>
+    <button class="ghost" id="live-close">閉じる</button>
+  </div>
+
+  <main class="layout">
+    <section class="hero">
+      <div class="hero-copy">
+        <h1>AIは「安くなる」or「高くなる」？今日の分水嶺だけ読む</h1>
+        <p>結論→反論→まとめ。3秒で「続きを読む理由」を作る。</p>
+        <div class="hero-meta">
+          <div class="pill">更新: <span id="last-updated">--:--</span></div>
+          <div class="pill">今日の厳選: 8本</div>
+          <div class="pill">読了目安: 5分</div>
+        </div>
+        <div class="scroll-cue">
+          下へスクロールして続きを読む
+          <span class="scroll-arrow">↓</span>
+        </div>
+      </div>
+      <div class="hero-panel">
+        <div class="panel-title">今日のハイライト</div>
+        <div id="highlight"></div>
+        <div class="panel-subtitle">人気TOP3</div>
+        <div id="top3" class="top3"></div>
+        <div class="panel-footer">
+          <div class="tiny">※ デモデータ。実運用ではAPIやクローラに差し替え可能。</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="controls">
+      <div class="search-box">
+        <input id="search" type="search" placeholder="キーワード検索 (例: Agent, GPU, 言語モデル)" />
+        <span class="search-hint">⌘/Ctrl + K</span>
+      </div>
+      <div class="filters">
+        <select id="sort">
+          <option value="trend">トレンド順</option>
+          <option value="new">新着順</option>
+          <option value="impact">影響度順</option>
+        </select>
+        <div class="chips" id="category-chips"></div>
+      </div>
+    </section>
+    <section class="grid">
+      <div class="main">
+        <div class="section-header">
+          <h2>まとめ記事</h2>
+          <div class="section-actions">
+            <button class="ghost" id="toggle-summary">要約: 表示</button>
+            <button class="ghost" id="toggle-group">表示: 通常</button>
+            <button class="ghost" id="toggle-auto">自動更新: ON</button>
+          </div>
+        </div>
+        <div id="articles" class="articles"></div>
+      </div>
+      <aside class="sidebar">
+        <div class="card">
+          <div class="card-title">週間ランキング</div>
+          <ol id="ranking" class="ranking"></ol>
+        </div>
+        <div class="card">
+          <div class="card-title">注目トピック</div>
+          <div id="topics" class="topics"></div>
+        </div>
+        <div class="card">
+          <div class="card-title">AI導入ヒント</div>
+          <ul class="tips">
+            <li>要約の要点は「影響」「導入ハードル」「ROI」で整理</li>
+            <li>PoC候補は90日以内の実装可能性で色分け</li>
+            <li>規制・倫理面は別枠でアラート化</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="card-title">設定</div>
+          <div class="settings">
+            <label>
+              テーマ
+              <select id="pref-theme">
+                <option value="sand">サンド</option>
+                <option value="mint">ミント</option>
+                <option value="ink">インク</option>
+              </select>
+            </label>
+            <label>
+              文字サイズ
+              <select id="pref-font">
+                <option value="sm">小さめ</option>
+                <option value="md">標準</option>
+                <option value="lg">大きめ</option>
+              </select>
+            </label>
+            <div class="settings-block">
+              優先カテゴリ
+              <div id="settings-categories" class="settings-categories"></div>
+              <label class="checkbox">
+                <input type="checkbox" id="pref-use-focus" />
+                優先カテゴリをデフォルト表示
+              </label>
+            </div>
+            <button class="ghost" id="pref-reset">設定をリセット</button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-title">保存した記事</div>
+          <div id="saved" class="saved">まだ保存はありません</div>
+        </div>
+        <div class="card">
+          <div class="card-title">TODO (今後の拡張)</div>
+          <ul class="tips">
+            <li>ユーザーアカウントとデバイス間同期</li>
+            <li>要約品質の監修フローと誤情報チェック</li>
+            <li>ランキングの投票/閲覧データ連携</li>
+          </ul>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <div id="article-modal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card" role="dialog" aria-modal="true">
+      <button class="modal-close" data-close>×</button>
+      <div class="modal-header">
+        <div class="modal-category" id="modal-category">カテゴリ</div>
+        <h2 id="modal-title">記事タイトル</h2>
+        <div class="modal-meta" id="modal-meta"></div>
+      </div>
+      <div class="modal-body">
+        <p id="modal-summary"></p>
+        <div class="modal-tags" id="modal-tags"></div>
+        <a id="modal-link" class="modal-link" href="#" target="_blank" rel="noopener">元記事を開く</a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div>AI Pulse Japan © 2025</div>
+    <div class="tiny">人気まとめサイトのUXを踏襲しつつ、AI特化の深掘りを強化。</div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

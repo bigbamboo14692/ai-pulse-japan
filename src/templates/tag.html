@@ -1,0 +1,37 @@
+<main class="layout">
+  <section class="category-overview">
+    <div class="section-header">
+      <h2>{{TAG_NAME}}</h2>
+      <div class="section-actions">
+        <div class="sort-toggle" id="category-sort">
+          <button class="ghost" data-sort="new">Latest</button>
+          <button class="ghost" data-sort="popular">Popular</button>
+        </div>
+        <span class="tiny">全 {{TOTAL_COUNT}} 件</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="grid">
+    <div class="main">
+      <div id="articles" class="articles"></div>
+      <div class="pagination">
+        {{PAGINATION}}
+      </div>
+    </div>
+    <aside class="sidebar">
+      <div class="card">
+        <div class="card-title">スポンサー</div>
+        <div class="ad-slot" data-slot="sidebar-top"></div>
+      </div>
+      <div class="card">
+        <div class="card-title">注目トピック</div>
+        <div id="topics" class="topics"></div>
+      </div>
+      <div class="card">
+        <div class="card-title">保存した記事</div>
+        <div id="saved" class="saved">まだ保存はありません</div>
+      </div>
+    </aside>
+  </section>
+</main>

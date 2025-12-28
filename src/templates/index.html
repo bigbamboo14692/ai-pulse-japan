@@ -1,0 +1,47 @@
+<main class="layout">
+  <section class="top-title">
+    <div class="site-title-wrap">
+      <img class="site-title-image" src="assets/mascot.png" alt="AI Pulse Japan" />
+      <h1 class="sr-only">AI Pulse Japan</h1>
+    </div>
+  </section>
+
+  <section class="ranking-bar">
+    <div class="section-header">
+      <h2>週間ランキング</h2>
+    </div>
+    <ol id="ranking" class="ranking horizontal"></ol>
+  </section>
+
+  <section class="controls">
+    <div class="search-box">
+      <input id="search" type="search" placeholder="キーワード検索 (例: Agent, GPU, 言語モデル)" />
+      <span class="search-hint">⌘/Ctrl + K</span>
+    </div>
+    <div class="filters">
+      <select id="sort">
+        <option value="trend">トレンド順</option>
+        <option value="new">新着順</option>
+        <option value="impact">影響度順</option>
+      </select>
+      <div class="chips" id="category-chips"></div>
+    </div>
+  </section>
+  <section class="list-block">
+    <div class="section-header">
+      <h2>まとめ記事</h2>
+      <div class="section-actions">
+        <button class="ghost" id="toggle-summary">要約: 表示</button>
+        <button class="ghost" id="toggle-auto">自動更新: ON</button>
+      </div>
+    </div>
+    <div id="articles" class="articles"></div>
+  </section>
+
+  <section class="comment-block">
+    <div class="section-header">
+      <h2>最新コメント</h2>
+    </div>
+    <div id="latest-comments" class="latest-comments"></div>
+  </section>
+</main>

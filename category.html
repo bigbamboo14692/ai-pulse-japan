@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Pulse Japan | カテゴリ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body data-page="category">
+  <div class="ambient"></div>
+  <header class="site-header">
+    <div class="brand">
+      <div class="logo">AI Pulse Japan</div>
+      <div class="tagline">海外のAI動向を、日本語で噛み砕く</div>
+    </div>
+    <nav class="nav">
+      <a href="index.html">トップ</a>
+      <a href="category.html" class="active">カテゴリ</a>
+    </nav>
+    <div class="header-actions">
+      <button class="ghost" id="toggle-density">密度: 標準</button>
+      <button class="cta">無料で試す</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="category-overview">
+      <div class="section-header">
+        <h2>カテゴリ一覧</h2>
+        <div class="section-actions">
+          <button class="ghost" id="toggle-group">表示: 通常</button>
+        </div>
+      </div>
+      <div id="category-chips" class="chips"></div>
+    </section>
+
+    <section class="grid">
+      <div class="main">
+        <div id="articles" class="articles"></div>
+      </div>
+      <aside class="sidebar">
+        <div class="card">
+          <div class="card-title">注目トピック</div>
+          <div id="topics" class="topics"></div>
+        </div>
+        <div class="card">
+          <div class="card-title">保存した記事</div>
+          <div id="saved" class="saved">まだ保存はありません</div>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <div id="article-modal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card" role="dialog" aria-modal="true">
+      <button class="modal-close" data-close>×</button>
+      <div class="modal-header">
+        <div class="modal-category" id="modal-category">カテゴリ</div>
+        <h2 id="modal-title">記事タイトル</h2>
+        <div class="modal-meta" id="modal-meta"></div>
+      </div>
+      <div class="modal-body">
+        <p id="modal-summary"></p>
+        <div class="modal-tags" id="modal-tags"></div>
+        <a id="modal-link" class="modal-link" href="#" target="_blank" rel="noopener">元記事を開く</a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div>AI Pulse Japan © 2025</div>
+    <div class="tiny">カテゴリから深掘りして読み回れる設計。</div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<main class="layout">
+  <section class="article-detail">
+    <div class="article-hero">
+      <img src="{{THUMB}}" alt="{{ARTICLE_TITLE}}" />
+      <div>
+        <div class="meta">
+          <span class="category-pill" data-category="{{ARTICLE_CATEGORY}}">{{ARTICLE_CATEGORY}}</span>
+          <span>{{ARTICLE_DATE}}</span>
+        </div>
+        <h1>{{ARTICLE_TITLE}}</h1>
+        <p class="article-summary">{{ARTICLE_SUMMARY}}</p>
+      </div>
+    </div>
+
+    <div class="article-tags">
+      {{ARTICLE_TAGS}}
+    </div>
+
+    <div class="article-footer">
+      <a href="{{SOURCE_URL}}" target="_blank" rel="noopener">ソースを見る</a>
+    </div>
+  </section>
+
+  <section class="comment-block">
+    <div class="section-header">
+      <h2>最新コメント</h2>
+    </div>
+    <div id="latest-comments" class="latest-comments"></div>
+  </section>
+
+  <section class="related-panel" id="next-read">
+    <div class="section-header">
+      <h2>次に読む</h2>
+    </div>
+    <div class="next-read">
+      {{NEXT_BLOCK}}
+    </div>
+  </section>
+</main>

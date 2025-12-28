@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{{TITLE}}</title>
+  <meta name="description" content="{{DESCRIPTION}}" />
+  <link rel="canonical" href="{{CANONICAL}}" />
+  <meta property="og:title" content="{{OG_TITLE}}" />
+  <meta property="og:description" content="{{DESCRIPTION}}" />
+  <meta property="og:url" content="{{CANONICAL}}" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="AI Pulse Japan" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="{{ASSET_BASE}}/styles.css" />
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1401766773994885"
+    crossorigin="anonymous"></script>
+</head>
+<body data-page="{{PAGE}}" {{BODY_ATTRS}}>
+  <div class="ambient"></div>
+  <header class="site-header">
+    <div class="brand">
+      <div class="logo">AI Pulse Japan</div>
+      <div class="tagline">海外のAI動向を、日本語で噛み砕く</div>
+    </div>
+    <nav class="nav">
+      <a href="index.html" class="active">トップ</a>
+      <a href="category.html">カテゴリ</a>
+    </nav>
+    <div class="header-actions">
+      <button class="ghost" id="toggle-density">密度: 標準</button>
+    </div>
+  </header>
+  {{BODY}}
+
+  <div id="article-modal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card" role="dialog" aria-modal="true">
+      <button class="modal-close" data-close>×</button>
+      <div class="modal-header">
+        <div class="modal-category" id="modal-category">カテゴリ</div>
+        <h2 id="modal-title">記事タイトル</h2>
+        <div class="modal-meta" id="modal-meta"></div>
+      </div>
+      <div class="modal-body">
+        <p id="modal-summary"></p>
+        <div class="modal-tags" id="modal-tags"></div>
+        <a id="modal-link" class="modal-link" href="#" target="_blank" rel="noopener">元記事を開く</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="nextbar" class="nextbar" aria-hidden="true">
+    <a id="nextbar-link" class="nextbar-link" href="#">
+      <span class="nextbar-label">次に読む</span>
+      <span id="nextbar-title" class="nextbar-title">記事タイトル</span>
+      <span class="nextbar-meta">
+        <span id="nextbar-category" class="category-pill">カテゴリ</span>
+        <span class="nextbar-action">読む</span>
+      </span>
+    </a>
+    <button id="nextbar-close" class="nextbar-close" aria-label="閉じる">×</button>
+  </div>
+
+  <footer class="site-footer">
+    <div>AI Pulse Japan © 2025</div>
+    <div class="tiny">人気まとめサイトのUXを踏襲しつつ、AI特化の深掘りを強化。</div>
+    <div class="footer-links">
+      <a href="/about.html">運営者情報</a>
+      <a href="/privacy.html">プライバシーポリシー</a>
+    </div>
+  </footer>
+
+  <script src="{{ASSET_BASE}}/app.js"></script>
+</body>
+</html>
