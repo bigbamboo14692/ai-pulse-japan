@@ -1,5 +1,6 @@
 import fs from "fs";
 import path from "path";
+import { generateOgImages } from "./og.mjs";
 
 const root = process.cwd();
 const src = (...p) => path.join(root, "src", ...p);
@@ -7,11 +8,16 @@ const dist = (...p) => path.join(root, "dist", ...p);
 const SITE_URL = process.env.SITE_URL || "https://example.com";
 const PAGE_SIZE = 20;
 const CATEGORY_LABELS = {
-  model: "モデル",
+  research: "研究",
   product: "プロダクト",
-  usecase: "活用",
-  ops: "運用",
-  policy: "政策"
+  regulation: "規制",
+  incident: "事故",
+  frontier: "最先端",
+  issue: "問題",
+  trend: "話題",
+  economy: "経済影響",
+  model: "モデル",
+  usecase: "活用"
 };
 
 function ensureDir(p) {
@@ -42,6 +48,7 @@ function render(layout, body, vars) {
 ensureDir(dist());
 copyDir(src("assets"), dist("assets"));
 copyDir(src("data"), dist("data"));
+ensureDir(dist("assets", "og"));
 ensureDir(dist("tag"));
 
 const layout = fs.readFileSync(src("templates", "layout.html"), "utf8");
@@ -51,7 +58,34 @@ const categoryBody = fs.readFileSync(src("templates", "category.html"), "utf8");
 const privacyBody = fs.readFileSync(src("templates", "privacy.html"), "utf8");
 const aboutBody = fs.readFileSync(src("templates", "about.html"), "utf8");
 const articles = JSON.parse(fs.readFileSync(src("data", "articles.json"), "utf8"));
-const published = articles.filter((item) => item.status === "published");
+let ogReady = false;
+try {
+  await generateOgImages({
+    articles,
+    outDir: dist("assets", "og"),
+    siteName: "AI Pulse Japan",
+    defaultTitle: "AI Pulse Japan"
+  });
+  ogReady = true;
+} catch (error) {
+  console.warn("OG image generation skipped:", error.message);
+}
+
+const articlesWithThumb = articles.map((article) => {
+  if (article.thumb) return article;
+  const ogPath = dist("assets", "og", `${article.id}.png`);
+  if (ogReady && fs.existsSync(ogPath)) {
+    return { ...article, thumb: `/assets/og/${article.id}.png` };
+  }
+  return article;
+});
+
+fs.writeFileSync(
+  dist("data", "articles.json"),
+  JSON.stringify(articlesWithThumb, null, 2) + "\n"
+);
+
+const published = articlesWithThumb.filter((item) => item.status === "published");
 
 function escapeHtml(value) {
   return String(value)
@@ -74,6 +108,16 @@ function excerpt(value, max = 90) {
 
 function stripHtml(value) {
   return String(value || "").replace(/<[^>]*>/g, " ");
+}
+
+function summaryToParagraphs(summary) {
+  const sentences = String(summary || "")
+    .split(/[。.!?]/)
+    .map((s) => s.trim())
+    .filter(Boolean)
+    .slice(0, 6);
+  if (!sentences.length) return "";
+  return sentences.map((s) => `<p>${escapeHtml(s)}。</p>`).join("");
 }
 
 function buildSummary(article) {
@@ -153,6 +197,27 @@ const sitemapUrls = ["/index.html"];
 
 for (const article of published) {
   const articleThumb = article.thumb || "/assets/placeholder.svg";
+  let sourceName = article.source_name || "";
+  if (!sourceName && article.source_url) {
+    try {
+      const host = new URL(article.source_url).hostname.replace(/^www\./, "");
+      sourceName = host;
+    } catch {
+      sourceName = "";
+    }
+  }
+  const sourceBlock = sourceName
+    ? `<a href="${article.source_url || "#"}" target="_blank" rel="noopener">${escapeHtml(sourceName)}</a>`
+    : `<span class="tiny">元記事情報がありません</span>`;
+  const summaryText = article.summary || buildSummary(article);
+  const rawContent = String(article.content_html || "");
+  const hasThread = /class=['"]res['"]/.test(rawContent);
+  const contentHtml = !rawContent || hasThread
+    ? summaryToParagraphs(summaryText) || `<p class="tiny">本文は準備中です。</p>`
+    : rawContent;
+  const editorComment = article.editor_comment
+    ? `<p class="editor-comment">${escapeHtml(article.editor_comment)}</p>`
+    : "";
   const tagsHtml = (article.tags || [])
     .map((tag) => {
       const slug = tagSlug(tag);
@@ -230,9 +295,12 @@ for (const article of published) {
     ARTICLE_TITLE: escapeHtml(article.title),
     ARTICLE_DATE: formatDate(article.created_at),
     ARTICLE_CATEGORY: escapeHtml(categoryLabel(article.category)),
-    ARTICLE_SUMMARY: escapeHtml(buildSummary(article)),
+    ARTICLE_SUMMARY: escapeHtml(summaryText),
     ARTICLE_TAGS: tagsHtml,
     SOURCE_URL: article.source_url || "#",
+    SOURCE_BLOCK: sourceBlock,
+    CONTENT_HTML: contentHtml,
+    EDITOR_COMMENT: editorComment,
     NEXT_BLOCK: nextBlockHtml,
     THUMB: articleThumb
   });

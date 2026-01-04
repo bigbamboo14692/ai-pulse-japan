@@ -4,6 +4,7 @@
   "description": "- Fix the local UI as static templates. - Generate draft articles in another process (DB/JSON + admin UI). - Publish only after human approval.",
   "main": "index.js",
   "scripts": {
+    "ingest": "node scripts/ingest.mjs --rss",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
@@ -11,6 +12,7 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
-    "canvas": "^3.2.0"
+    "canvas": "^3.2.0",
+    "fast-xml-parser": "^4.5.3"
   }
 }

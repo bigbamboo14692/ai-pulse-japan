@@ -1,0 +1,159 @@
+{
+  "sources": [
+    {
+      "id": "openai-blog",
+      "name": "OpenAI Blog",
+      "type": "rss",
+      "url": "https://openai.com/blog/rss.xml",
+      "category_hint": "frontier",
+      "priority": 95
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "type": "rsshub",
+      "url": "https://www.anthropic.com/index.xml",
+      "rsshub_path": "/anthropic/engineering",
+      "category_hint": "frontier",
+      "priority": 92,
+      "notes": "news/researchが失敗するためengineeringを使用"
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI Blog",
+      "type": "rss",
+      "url": "https://blog.google/technology/ai/rss/",
+      "category_hint": "research",
+      "priority": 90
+    },
+    {
+      "id": "hf-blog",
+      "name": "Hugging Face Blog",
+      "type": "rss",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "category_hint": "research",
+      "priority": 88
+    },
+    {
+      "id": "papers-with-code",
+      "name": "Papers with Code",
+      "type": "rss",
+      "url": "https://paperswithcode.com/feeds/latest.xml",
+      "category_hint": "research",
+      "priority": 86
+    },
+    {
+      "id": "latent-space",
+      "name": "Latent Space",
+      "type": "rss",
+      "url": "https://www.latent.space/feed",
+      "category_hint": "trend",
+      "priority": 84
+    },
+    {
+      "id": "lil-log",
+      "name": "Lil'Log (Lilian Weng)",
+      "type": "rss",
+      "url": "https://lilianweng.github.io/lil-log/feed.xml",
+      "category_hint": "research",
+      "priority": 84
+    },
+    {
+      "id": "the-batch",
+      "name": "The Batch (DeepLearning.AI)",
+      "type": "rsshub",
+      "url": "https://www.deeplearning.ai/feed/",
+      "rsshub_path": "/deeplearning/the-batch",
+      "category_hint": "trend",
+      "priority": 83,
+      "notes": "rsshub_pathを設定。The Batchのみ抽出する場合はタイトル/カテゴリでフィルタ"
+    },
+    {
+      "id": "alignment-forum",
+      "name": "Alignment Forum",
+      "type": "rss",
+      "url": "https://www.alignmentforum.org/feed.xml?view=curated",
+      "category_hint": "issue",
+      "priority": 82
+    },
+    {
+      "id": "ben-evans",
+      "name": "Ben Evans",
+      "type": "rss",
+      "url": "https://www.ben-evans.com/benedictevans?format=rss",
+      "category_hint": "economy",
+      "priority": 80
+    },
+    {
+      "id": "radical-reads",
+      "name": "Radical Reads",
+      "type": "rss",
+      "url": "https://www.radical.vc/radical-reads?format=rss",
+      "category_hint": "economy",
+      "priority": 78
+    },
+    {
+      "id": "stlouis-fed",
+      "name": "St. Louis Fed (On the Economy)",
+      "type": "rss",
+      "url": "https://fredblog.stlouisfed.org/feed/",
+      "category_hint": "economy",
+      "priority": 76,
+      "notes": "FRED公式ブログのRSSを使用"
+    },
+    {
+      "id": "rieti",
+      "name": "RIETI",
+      "type": "manual",
+      "url": "https://www.rieti.go.jp/jp/index.html",
+      "category_hint": "economy",
+      "priority": 74,
+      "notes": "RSSが取得できないため手動URL入力"
+    },
+    {
+      "id": "semi-analysis",
+      "name": "SemiAnalysis",
+      "type": "manual",
+      "url": "https://www.semianalysis.com/",
+      "category_hint": "economy",
+      "priority": 80,
+      "notes": "No stable RSS; add via manual URL input."
+    },
+    {
+      "id": "the-information",
+      "name": "The Information (Finance/VC)",
+      "type": "manual",
+      "url": "https://www.theinformation.com/",
+      "category_hint": "economy",
+      "priority": 80,
+      "notes": "Paywalled; add via manual URL input."
+    },
+    {
+      "id": "anthropic-economic-index",
+      "name": "Anthropic Economic Index",
+      "type": "manual",
+      "url": "https://www.anthropic.com/anthropic-economic-index",
+      "category_hint": "economy",
+      "priority": 78,
+      "notes": "Manual URL input."
+    },
+    {
+      "id": "motley-fool",
+      "name": "The Motley Fool",
+      "type": "manual",
+      "url": "https://www.fool.com/",
+      "category_hint": "economy",
+      "priority": 70,
+      "notes": "Manual URL input."
+    },
+    {
+      "id": "seeking-alpha",
+      "name": "Seeking Alpha",
+      "type": "manual",
+      "url": "https://seekingalpha.com/",
+      "category_hint": "economy",
+      "priority": 70,
+      "notes": "Manual URL input."
+    }
+  ]
+}

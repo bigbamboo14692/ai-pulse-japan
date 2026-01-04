@@ -13,6 +13,13 @@
   --cat-usage: linear-gradient(120deg, #ffd166, #ff7a00);
   --cat-ops: linear-gradient(120deg, #b5179e, #7209b7);
   --cat-policy: linear-gradient(120deg, #f72585, #ff4d6d);
+  --cat-research: linear-gradient(120deg, #5fa8d3, #3a86ff);
+  --cat-regulation: linear-gradient(120deg, #f72585, #ff4d6d);
+  --cat-incident: linear-gradient(120deg, #ff9f1c, #ff6b6b);
+  --cat-frontier: linear-gradient(120deg, #4cc9f0, #4361ee);
+  --cat-issue: linear-gradient(120deg, #8338ec, #5a189a);
+  --cat-trend: linear-gradient(120deg, #ffd166, #ff7a00);
+  --cat-economy: linear-gradient(120deg, #80ed99, #2a9d8f);
 }
 
 body[data-theme="mint"] {
@@ -597,12 +604,40 @@ select {
   background: var(--cat-model);
 }
 
+.category-pill[data-category="研究"] {
+  background: var(--cat-research);
+}
+
 .category-pill[data-category="プロダクト"] {
   background: var(--cat-product);
 }
 
+.category-pill[data-category="規制"] {
+  background: var(--cat-regulation);
+}
+
+.category-pill[data-category="事故"] {
+  background: var(--cat-incident);
+}
+
 .category-pill[data-category="活用"] {
   background: var(--cat-usage);
+}
+
+.category-pill[data-category="最先端"] {
+  background: var(--cat-frontier);
+}
+
+.category-pill[data-category="問題"] {
+  background: var(--cat-issue);
+}
+
+.category-pill[data-category="話題"] {
+  background: var(--cat-trend);
+}
+
+.category-pill[data-category="経済影響"] {
+  background: var(--cat-economy);
 }
 
 .category-pill[data-category="運用"] {
@@ -617,12 +652,40 @@ select {
   border-color: rgba(76, 201, 240, 0.4);
 }
 
+.article[data-category="研究"] {
+  border-color: rgba(95, 168, 211, 0.4);
+}
+
 .article[data-category="プロダクト"] {
   border-color: rgba(44, 245, 160, 0.35);
 }
 
+.article[data-category="規制"] {
+  border-color: rgba(247, 37, 133, 0.35);
+}
+
+.article[data-category="事故"] {
+  border-color: rgba(255, 159, 28, 0.4);
+}
+
 .article[data-category="活用"] {
   border-color: rgba(255, 209, 102, 0.35);
+}
+
+.article[data-category="最先端"] {
+  border-color: rgba(76, 201, 240, 0.4);
+}
+
+.article[data-category="問題"] {
+  border-color: rgba(131, 56, 236, 0.35);
+}
+
+.article[data-category="話題"] {
+  border-color: rgba(255, 209, 102, 0.35);
+}
+
+.article[data-category="経済影響"] {
+  border-color: rgba(128, 237, 153, 0.35);
 }
 
 .article[data-category="運用"] {
@@ -991,12 +1054,40 @@ select {
   background: var(--cat-model);
 }
 
+.modal-category[data-category="研究"] {
+  background: var(--cat-research);
+}
+
 .modal-category[data-category="プロダクト"] {
   background: var(--cat-product);
 }
 
+.modal-category[data-category="規制"] {
+  background: var(--cat-regulation);
+}
+
+.modal-category[data-category="事故"] {
+  background: var(--cat-incident);
+}
+
 .modal-category[data-category="活用"] {
   background: var(--cat-usage);
+}
+
+.modal-category[data-category="最先端"] {
+  background: var(--cat-frontier);
+}
+
+.modal-category[data-category="問題"] {
+  background: var(--cat-issue);
+}
+
+.modal-category[data-category="話題"] {
+  background: var(--cat-trend);
+}
+
+.modal-category[data-category="経済影響"] {
+  background: var(--cat-economy);
 }
 
 .modal-category[data-category="運用"] {
@@ -1149,6 +1240,58 @@ body.compact .article {
   line-height: 1.8;
   color: var(--ink);
   margin-top: 8px;
+}
+
+.article-body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: var(--card);
+  padding: 16px;
+  border-radius: 18px;
+  border: 1px solid rgba(20, 22, 26, 0.16);
+}
+
+.source-intro {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.source-intro a {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.source-label {
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-family: "Orbitron", sans-serif;
+}
+
+.article-content {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 15px;
+  line-height: 1.8;
+  color: var(--ink);
+}
+
+.article-content p {
+  margin: 0;
+}
+
+.editor-comment {
+  margin-top: 8px;
+  color: #2d6cdf;
+  font-weight: 600;
+  font-size: 14px;
 }
 
 .content-body {

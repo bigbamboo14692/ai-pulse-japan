@@ -4,7 +4,11 @@
     "status": "published",
     "title": "GPU価格、下がる？上がる？規制×需要で揺れすぎる件",
     "category": "model",
-    "tags": ["GPU", "推論", "供給"],
+    "tags": [
+      "GPU",
+      "推論",
+      "供給"
+    ],
     "created_at": "2025-12-23T09:00:00+09:00",
     "source_url": "https://example.com/thread/gpu",
     "summary": "供給は増えてるのに、需要はさらに上。",
@@ -16,8 +20,12 @@
     "id": "20251223-002",
     "status": "published",
     "title": "規制が先か、競争が先か？EU新指針が強めすぎる件",
-    "category": "policy",
-    "tags": ["規制", "監査", "ガバナンス"],
+    "category": "regulation",
+    "tags": [
+      "規制",
+      "監査",
+      "ガバナンス"
+    ],
     "created_at": "2025-12-23T08:20:00+09:00",
     "source_url": "https://example.com/thread/eu-policy",
     "summary": "評価義務の範囲が一気に広がった。",
@@ -30,7 +38,11 @@
     "status": "published",
     "title": "エージェントは便利すぎる？監視設計の差で天国と地獄",
     "category": "product",
-    "tags": ["エージェント", "自動化", "監視"],
+    "tags": [
+      "エージェント",
+      "自動化",
+      "監視"
+    ],
     "created_at": "2025-12-23T07:30:00+09:00",
     "source_url": "https://example.com/thread/agent",
     "summary": "自動化は進むが、監視がないと事故る。",
@@ -43,7 +55,11 @@
     "status": "published",
     "title": "小型モデル vs 巨大モデル、90日PoCで勝つのはどっち？",
     "category": "model",
-    "tags": ["蒸留", "評価", "PoC"],
+    "tags": [
+      "蒸留",
+      "評価",
+      "PoC"
+    ],
     "created_at": "2025-12-23T07:00:00+09:00",
     "source_url": "https://example.com/thread/small-model",
     "summary": "本番化の鍵は「速度と保守」。",
@@ -55,8 +71,12 @@
     "id": "20251223-005",
     "status": "published",
     "title": "Copilotは本当に生産性を上げたのか？導入7割の答え",
-    "category": "ops",
-    "tags": ["Copilot", "ROI", "運用"],
+    "category": "incident",
+    "tags": [
+      "Copilot",
+      "ROI",
+      "運用"
+    ],
     "created_at": "2025-12-23T06:40:00+09:00",
     "source_url": "https://example.com/thread/copilot",
     "summary": "使われ方の差でROIが二極化。",
@@ -68,8 +88,12 @@
     "id": "20251223-006",
     "status": "published",
     "title": "著作権と学習データ、結局どこまでOK？",
-    "category": "policy",
-    "tags": ["著作権", "法務", "データ"],
+    "category": "regulation",
+    "tags": [
+      "著作権",
+      "法務",
+      "データ"
+    ],
     "created_at": "2025-12-23T06:10:00+09:00",
     "source_url": "https://example.com/thread/copyright",
     "summary": "透明性と補償が焦点化。",
@@ -82,7 +106,11 @@
     "status": "published",
     "title": "医療AI、推進派と慎重派の溝が深すぎる件",
     "category": "usecase",
-    "tags": ["医療", "臨床", "説明可能性"],
+    "tags": [
+      "医療",
+      "臨床",
+      "説明可能性"
+    ],
     "created_at": "2025-12-23T05:40:00+09:00",
     "source_url": "https://example.com/thread/health",
     "summary": "説明可能性と責任分界が争点。",
@@ -95,7 +123,11 @@
     "status": "published",
     "title": "投資マネーはAIインフラへ。なぜアプリより先？",
     "category": "product",
-    "tags": ["投資", "インフラ", "GPU"],
+    "tags": [
+      "投資",
+      "インフラ",
+      "GPU"
+    ],
     "created_at": "2025-12-23T05:20:00+09:00",
     "source_url": "https://example.com/thread/infrastructure",
     "summary": "電力・冷却・供給網が勝負。",
@@ -107,8 +139,12 @@
     "id": "20251223-009",
     "status": "published",
     "title": "AI人材、足りない？余ってる？現場の体感が割れすぎ",
-    "category": "ops",
-    "tags": ["人材", "組織", "採用"],
+    "category": "incident",
+    "tags": [
+      "人材",
+      "組織",
+      "採用"
+    ],
     "created_at": "2025-12-23T04:50:00+09:00",
     "source_url": "https://example.com/thread/talent",
     "summary": "採用より育成が効くフェーズに入った。",
@@ -118,10 +154,14 @@
   },
   {
     "id": "20251223-010",
-    "status": "draft",
+    "status": "published",
     "title": "画像生成は飽和した？動画AIへの移行が早すぎる",
     "category": "product",
-    "tags": ["生成AI", "動画", "プロダクト"],
+    "tags": [
+      "生成AI",
+      "動画",
+      "プロダクト"
+    ],
     "created_at": "2025-12-23T04:10:00+09:00",
     "source_url": "https://example.com/thread/video",
     "summary": "動画生成の導入障壁が下がりつつある。",
@@ -133,8 +173,12 @@
     "id": "20251223-011",
     "status": "published",
     "title": "レッドチーム、やるかやらないかで差がつきすぎる",
-    "category": "policy",
-    "tags": ["安全性", "監査", "レッドチーム"],
+    "category": "regulation",
+    "tags": [
+      "安全性",
+      "監査",
+      "レッドチーム"
+    ],
     "created_at": "2025-12-23T03:40:00+09:00",
     "source_url": "https://example.com/thread/redteam",
     "summary": "安全性評価のテンプレが整備された。",
@@ -147,12 +191,1055 @@
     "status": "published",
     "title": "マルチモーダル検索、製造現場で刺さる理由",
     "category": "usecase",
-    "tags": ["マルチモーダル", "製造", "検知"],
+    "tags": [
+      "マルチモーダル",
+      "製造",
+      "検知"
+    ],
     "created_at": "2025-12-23T03:00:00+09:00",
     "source_url": "https://example.com/thread/factory",
     "summary": "画像・音・センサーの統合で異常検知が高速化。",
     "impact": 80,
     "trend_score": 75,
     "content_html": "<div class='res'><span class='role'>ボケ</span>結局センサーでしょ？</div><div class='res'><span class='role'>ツッコミ</span>統合しないと精度が出ない。</div><div class='res'><span class='role'>整理</span>既存データレイクが鍵。</div>"
+  },
+  {
+    "id": "20260102-7mqt",
+    "status": "published",
+    "title": "Announcing OpenAI Grove Cohort 2",
+    "category": "product",
+    "tags": [
+      "OpenAI"
+    ],
+    "created_at": "2026-01-02T10:00:00.000Z",
+    "source_url": "https://openai.com/index/openai-grove",
+    "source_name": "OpenAI Blog",
+    "summary": "Applications are now open for OpenAI Grove Cohort 2, a 5-week founder program designed for individuals at any stage, from pre-idea to product. Participants receive $50K in API credits, early access to AI tools, and hands-on mentorship from ",
+    "content_html": "<p>Applications are now open for OpenAI Grove Cohort 2, a 5-week founder program designed for individuals at any stage, from pre-idea to product。</p><p>Participants receive $50K in API credits, early access to AI tools, and hands-on mentorship from the OpenAI team。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-04T09:00:00+09:00"
+  },
+  {
+    "id": "20251222-os64",
+    "status": "published",
+    "title": "Continuously hardening ChatGPT Atlas against prompt injection",
+    "category": "incident",
+    "tags": [
+      "ChatGPT",
+      "OpenAI",
+      "エージェント"
+    ],
+    "created_at": "2025-12-22T00:00:00.000Z",
+    "source_url": "https://openai.com/index/hardening-atlas-against-prompt-injection",
+    "source_name": "OpenAI Blog",
+    "summary": "OpenAI is strengthening ChatGPT Atlas against prompt injection attacks using automated red teaming trained with reinforcement learning. This proactive discover-and-patch loop helps identify novel exploits early and harden the browser agent’",
+    "content_html": "<p>OpenAI is strengthening ChatGPT Atlas against prompt injection attacks using automated red teaming trained with reinforcement learning。</p><p>This proactive discover-and-patch loop helps identify novel exploits early and harden the browser agent’s defenses as AI becomes more agentic。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 100,
+    "trend_score": 78,
+    "publish_at": "2026-01-04T18:00:00+09:00"
+  },
+  {
+    "id": "20251222-10mu",
+    "status": "published",
+    "title": "One in a million: celebrating the customers shaping AI’s future",
+    "category": "product",
+    "tags": [
+      "OpenAI"
+    ],
+    "created_at": "2025-12-22T00:00:00.000Z",
+    "source_url": "https://openai.com/index/one-in-a-million-customers",
+    "source_name": "OpenAI Blog",
+    "summary": "More than one million customers around the world now use OpenAI to empower their teams and unlock new opportunities. This post highlights how companies like PayPal, Virgin Atlantic, BBVA, Cisco, Moderna, and Canva are transforming the way w",
+    "content_html": "<p>More than one million customers around the world now use OpenAI to empower their teams and unlock new opportunities。</p><p>This post highlights how companies like PayPal, Virgin Atlantic, BBVA, Cisco, Moderna, and Canva are transforming the way work gets done with AI。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-04T24:00:00+09:00"
+  },
+  {
+    "id": "20251218-bchl",
+    "status": "published",
+    "title": "Evaluating chain-of-thought monitorability",
+    "category": "frontier",
+    "tags": [
+      "OpenAI",
+      "評価"
+    ],
+    "created_at": "2025-12-18T12:00:00.000Z",
+    "source_url": "https://openai.com/index/evaluating-chain-of-thought-monitorability",
+    "source_name": "OpenAI Blog",
+    "summary": "OpenAI introduces a new framework and evaluation suite for chain-of-thought monitorability, covering 13 evaluations across 24 environments. Our findings show that monitoring a model’s internal reasoning is far more effective than monitoring",
+    "content_html": "<p>OpenAI introduces a new framework and evaluation suite for chain-of-thought monitorability, covering 13 evaluations across 24 environments。</p><p>Our findings show that monitoring a model’s internal reasoning is far more effective than monitoring outputs alone, offering a promising path toward scalable control as AI systems grow more capable。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-05T09:00:00+09:00"
+  },
+  {
+    "id": "20251218-j6wn",
+    "status": "published",
+    "title": "Updating our Model Spec with teen protections",
+    "category": "issue",
+    "tags": [
+      "ChatGPT",
+      "OpenAI",
+      "安全"
+    ],
+    "created_at": "2025-12-18T11:00:00.000Z",
+    "source_url": "https://openai.com/index/updating-model-spec-with-teen-protections",
+    "source_name": "OpenAI Blog",
+    "summary": "OpenAI is updating its Model Spec with new Under-18 Principles that define how ChatGPT should support teens with safe, age-appropriate guidance grounded in developmental science. The update strengthens guardrails, clarifies expected model b",
+    "content_html": "<p>OpenAI is updating its Model Spec with new Under-18 Principles that define how ChatGPT should support teens with safe, age-appropriate guidance grounded in developmental science。</p><p>The update strengthens guardrails, clarifies expected model behavior in higher-risk situations, and builds on our broader work to improve teen safety across ChatGPT。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-05T18:00:00+09:00"
+  },
+  {
+    "id": "20251218-qap8",
+    "status": "published",
+    "title": "Deepening our collaboration with the U.S. Department of Energy",
+    "category": "research",
+    "tags": [
+      "OpenAI"
+    ],
+    "created_at": "2025-12-18T11:00:00.000Z",
+    "source_url": "https://openai.com/index/us-department-of-energy-collaboration",
+    "source_name": "OpenAI Blog",
+    "summary": "OpenAI and the U.S. Department of Energy have signed a memorandum of understanding to deepen collaboration on AI and advanced computing in support of scientific discovery. The agreement builds on ongoing work with national laboratories and ",
+    "content_html": "<p>OpenAI and the U。</p><p>S。</p><p>Department of Energy have signed a memorandum of understanding to deepen collaboration on AI and advanced computing in support of scientific discovery。</p><p>The agreement builds on ongoing work with national laboratories and helps establish a framework for applying AI to high-impact research across the DOE ecosystem。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-05T24:00:00+09:00"
+  },
+  {
+    "id": "20251218-kehl",
+    "status": "published",
+    "title": "AI literacy resources for teens and parents",
+    "category": "frontier",
+    "tags": [
+      "ChatGPT",
+      "OpenAI"
+    ],
+    "created_at": "2025-12-18T11:00:00.000Z",
+    "source_url": "https://openai.com/index/ai-literacy-resources-for-teens-and-parents",
+    "source_name": "OpenAI Blog",
+    "summary": "OpenAI shares new AI literacy resources to help teens and parents use ChatGPT thoughtfully, safely, and with confidence. The guides include expert-vetted tips for responsible use, critical thinking, healthy boundaries, and supporting teens ",
+    "content_html": "<p>OpenAI shares new AI literacy resources to help teens and parents use ChatGPT thoughtfully, safely, and with confidence。</p><p>The guides include expert-vetted tips for responsible use, critical thinking, healthy boundaries, and supporting teens through emotional or sensitive topics。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-06T09:00:00+09:00"
+  },
+  {
+    "id": "20251218-8azv",
+    "status": "published",
+    "title": "Introducing GPT-5.2-Codex",
+    "category": "frontier",
+    "tags": [
+      "ChatGPT",
+      "OpenAI"
+    ],
+    "created_at": "2025-12-18T00:00:00.000Z",
+    "source_url": "https://openai.com/index/gpt-5-2-codex",
+    "source_name": "OpenAI Blog",
+    "summary": "GPT-5.2-Codex is OpenAI’s most advanced coding model, offering long-horizon reasoning, large-scale code transformations, and enhanced cybersecurity capabilities.",
+    "content_html": "<p>GPT-5。</p><p>2-Codex is OpenAI’s most advanced coding model, offering long-horizon reasoning, large-scale code transformations, and enhanced cybersecurity capabilities。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-04T09:00:00+09:00"
+  },
+  {
+    "id": "20251218-1o80",
+    "status": "published",
+    "title": "Addendum to GPT-5.2 System Card: GPT-5.2-Codex",
+    "category": "product",
+    "tags": [
+      "ChatGPT",
+      "エージェント",
+      "安全"
+    ],
+    "created_at": "2025-12-18T00:00:00.000Z",
+    "source_url": "https://openai.com/index/gpt-5-2-codex-system-card",
+    "source_name": "OpenAI Blog",
+    "summary": "This system card outlines the comprehensive safety measures implemented for GPT‑5.2-Codex. It details both model-level mitigations, such as specialized safety training for harmful tasks and prompt injections, and product-level mitigations l",
+    "content_html": "<p>This system card outlines the comprehensive safety measures implemented for GPT‑5。</p><p>2-Codex。</p><p>It details both model-level mitigations, such as specialized safety training for harmful tasks and prompt injections, and product-level mitigations like agent sandboxing and configurable network access。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-04T18:00:00+09:00"
+  },
+  {
+    "id": "20251217-1o1s",
+    "status": "draft",
+    "title": "Introducing OpenAI Academy for News Organizations",
+    "category": "product",
+    "tags": [
+      "OpenAI"
+    ],
+    "created_at": "2025-12-17T06:00:00.000Z",
+    "source_url": "https://openai.com/index/openai-academy-for-news-organizations",
+    "source_name": "OpenAI Blog",
+    "summary": "OpenAI is launching the OpenAI Academy for News Organizations, a new learning hub built with the American Journalism Project and The Lenfest Institute to help newsrooms use AI effectively. The Academy offers training, practical use cases, a",
+    "content_html": "<p>OpenAI is launching the OpenAI Academy for News Organizations, a new learning hub built with the American Journalism Project and The Lenfest Institute to help newsrooms use AI effectively。</p><p>The Academy offers training, practical use cases, and responsible-use guidance to support journalists, editors, and publishers as they adopt AI in their reporting and operations。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-04T24:00:00+09:00"
+  },
+  {
+    "id": "20251217-1hqx",
+    "status": "draft",
+    "title": "Developers can now submit apps to ChatGPT",
+    "category": "product",
+    "tags": [
+      "ChatGPT"
+    ],
+    "created_at": "2025-12-17T00:00:00.000Z",
+    "source_url": "https://openai.com/index/developers-can-now-submit-apps-to-chatgpt",
+    "source_name": "OpenAI Blog",
+    "summary": "Developers can now submit apps for review and publication in ChatGPT, with approved apps appearing in a new in-product directory for easy discovery. Updated tools, guidelines, and the Apps SDK help developers build powerful chat-native expe",
+    "content_html": "<p>Developers can now submit apps for review and publication in ChatGPT, with approved apps appearing in a new in-product directory for easy discovery。</p><p>Updated tools, guidelines, and the Apps SDK help developers build powerful chat-native experiences that bring real-world actions into ChatGPT。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-05T09:00:00+09:00"
+  },
+  {
+    "id": "20251216-j0lv",
+    "status": "draft",
+    "title": "Evaluating AI’s ability to perform scientific research tasks",
+    "category": "research",
+    "tags": [
+      "OpenAI"
+    ],
+    "created_at": "2025-12-16T09:00:00.000Z",
+    "source_url": "https://openai.com/index/frontierscience",
+    "source_name": "OpenAI Blog",
+    "summary": "OpenAI introduces FrontierScience, a benchmark testing AI reasoning in physics, chemistry, and biology to measure progress toward real scientific research.",
+    "content_html": "<p>OpenAI introduces FrontierScience, a benchmark testing AI reasoning in physics, chemistry, and biology to measure progress toward real scientific research。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-05T18:00:00+09:00"
+  },
+  {
+    "id": "20251216-fo9m",
+    "status": "draft",
+    "title": "Measuring AI’s capability to accelerate biological research",
+    "category": "research",
+    "tags": [
+      "ChatGPT",
+      "OpenAI",
+      "評価"
+    ],
+    "created_at": "2025-12-16T08:00:00.000Z",
+    "source_url": "https://openai.com/index/accelerating-biological-research-in-the-wet-lab",
+    "source_name": "OpenAI Blog",
+    "summary": "OpenAI introduces a real-world evaluation framework to measure how AI can accelerate biological research in the wet lab. Using GPT-5 to optimize a molecular cloning protocol, the work explores both the promise and risks of AI-assisted exper",
+    "content_html": "<p>OpenAI introduces a real-world evaluation framework to measure how AI can accelerate biological research in the wet lab。</p><p>Using GPT-5 to optimize a molecular cloning protocol, the work explores both the promise and risks of AI-assisted experimentation。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-05T24:00:00+09:00"
+  },
+  {
+    "id": "20251216-1sna",
+    "status": "draft",
+    "title": "The new ChatGPT Images is here",
+    "category": "product",
+    "tags": [
+      "ChatGPT"
+    ],
+    "created_at": "2025-12-16T00:00:00.000Z",
+    "source_url": "https://openai.com/index/new-chatgpt-images-is-here",
+    "source_name": "OpenAI Blog",
+    "summary": "The new ChatGPT Images is powered by our flagship image generation model, delivering more precise edits, consistent details, and image generation up to 4× faster. The upgraded model is rolling out to all ChatGPT users today and is also avai",
+    "content_html": "<p>The new ChatGPT Images is powered by our flagship image generation model, delivering more precise edits, consistent details, and image generation up to 4× faster。</p><p>The upgraded model is rolling out to all ChatGPT users today and is also available in the API as GPT-Image-1。</p><p>5。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-06T09:00:00+09:00"
+  },
+  {
+    "id": "20251212-1np8",
+    "status": "draft",
+    "title": "BBVA and OpenAI collaborate to transform global banking",
+    "category": "regulation",
+    "tags": [
+      "OpenAI",
+      "ChatGPT"
+    ],
+    "created_at": "2025-12-12T00:00:00.000Z",
+    "source_url": "https://openai.com/index/bbva-collaboration-expansion",
+    "source_name": "OpenAI Blog",
+    "summary": "BBVA is expanding its work with OpenAI through a multi-year AI transformation program, rolling out ChatGPT Enterprise to all 120,000 employees. Together, the companies will develop AI solutions that enhance customer interactions, streamline",
+    "content_html": "<p>BBVA is expanding its work with OpenAI through a multi-year AI transformation program, rolling out ChatGPT Enterprise to all 120,000 employees。</p><p>Together, the companies will develop AI solutions that enhance customer interactions, streamline operations, and help build an AI-native banking experience。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 100,
+    "trend_score": 78,
+    "publish_at": "2026-01-04T09:00:00+09:00"
+  },
+  {
+    "id": "20251212-1e0o",
+    "status": "draft",
+    "title": "BNY builds “AI for everyone, everywhere” with OpenAI",
+    "category": "frontier",
+    "tags": [
+      "OpenAI",
+      "エージェント"
+    ],
+    "created_at": "2025-12-12T00:00:00.000Z",
+    "source_url": "https://openai.com/index/bny",
+    "source_name": "OpenAI Blog",
+    "summary": "BNY is using OpenAI technology to expand AI adoption enterprise-wide. Through its Eliza platform, 20,000+ employees are building AI agents that enhance efficiency and improve client outcomes.",
+    "content_html": "<p>BNY is using OpenAI technology to expand AI adoption enterprise-wide。</p><p>Through its Eliza platform, 20,000+ employees are building AI agents that enhance efficiency and improve client outcomes。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-04T18:00:00+09:00"
+  },
+  {
+    "id": "20251212-rvx4",
+    "status": "draft",
+    "title": "How We Used Codex to Ship Sora for Android in 28 Days",
+    "category": "product",
+    "tags": [
+      "OpenAI"
+    ],
+    "created_at": "2025-12-12T00:00:00.000Z",
+    "source_url": "https://openai.com/index/shipping-sora-for-android-with-codex",
+    "source_name": "OpenAI Blog",
+    "summary": "OpenAI shipped Sora for Android in 28 days using Codex. AI-assisted planning, translation, and parallel coding workflows helped a nimble team deliver rapid, reliable development.",
+    "content_html": "<p>OpenAI shipped Sora for Android in 28 days using Codex。</p><p>AI-assisted planning, translation, and parallel coding workflows helped a nimble team deliver rapid, reliable development。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-04T24:00:00+09:00"
+  },
+  {
+    "id": "20251211-2t3m",
+    "status": "draft",
+    "title": "Advancing science and math with GPT-5.2",
+    "category": "research",
+    "tags": [
+      "ChatGPT",
+      "OpenAI"
+    ],
+    "created_at": "2025-12-11T10:00:00.000Z",
+    "source_url": "https://openai.com/index/gpt-5-2-for-science-and-math",
+    "source_name": "OpenAI Blog",
+    "summary": "GPT-5.2 is OpenAI’s strongest model yet for math and science, setting new state-of-the-art results on benchmarks like GPQA Diamond and FrontierMath. This post shows how those gains translate into real research progress, including solving an",
+    "content_html": "<p>GPT-5。</p><p>2 is OpenAI’s strongest model yet for math and science, setting new state-of-the-art results on benchmarks like GPQA Diamond and FrontierMath。</p><p>This post shows how those gains translate into real research progress, including solving an open theoretical problem and generating reliable mathematical proofs。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-05T09:00:00+09:00"
+  },
+  {
+    "id": "20251211-jetf",
+    "status": "draft",
+    "title": "Update to GPT-5 System Card: GPT-5.2",
+    "category": "research",
+    "tags": [
+      "ChatGPT",
+      "OpenAI",
+      "安全"
+    ],
+    "created_at": "2025-12-11T00:00:00.000Z",
+    "source_url": "https://openai.com/index/gpt-5-system-card-update-gpt-5-2",
+    "source_name": "OpenAI Blog",
+    "summary": "GPT-5.2 is the latest model family in the GPT-5 series. The comprehensive safety mitigation approach for these models is largely the same as that described in the GPT-5 System Card and GPT-5.1 System Card. Like OpenAI’s other models, the GP",
+    "content_html": "<p>GPT-5。</p><p>2 is the latest model family in the GPT-5 series。</p><p>The comprehensive safety mitigation approach for these models is largely the same as that described in the GPT-5 System Card and GPT-5。</p><p>1 System Card。</p><p>Like OpenAI’s other models, the GPT-5。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-05T18:00:00+09:00"
+  },
+  {
+    "id": "20251211-1db6",
+    "status": "draft",
+    "title": "The Walt Disney Company and OpenAI reach landmark agreement to bring beloved characters to Sora",
+    "category": "product",
+    "tags": [
+      "OpenAI",
+      "ChatGPT"
+    ],
+    "created_at": "2025-12-11T00:00:00.000Z",
+    "source_url": "https://openai.com/index/disney-sora-agreement",
+    "source_name": "OpenAI Blog",
+    "summary": "Disney and OpenAI have reached an agreement to bring more than 200 Disney, Marvel, Pixar and Star Wars characters to Sora for fan-inspired short videos. The agreement emphasizes responsible AI in entertainment and includes Disney’s company-",
+    "content_html": "<p>Disney and OpenAI have reached an agreement to bring more than 200 Disney, Marvel, Pixar and Star Wars characters to Sora for fan-inspired short videos。</p><p>The agreement emphasizes responsible AI in entertainment and includes Disney’s company-wide use of ChatGPT Enterprise and the OpenAI API。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-05T24:00:00+09:00"
+  },
+  {
+    "id": "20251211-15t7",
+    "status": "draft",
+    "title": "Ten years",
+    "category": "research",
+    "tags": [
+      "OpenAI"
+    ],
+    "created_at": "2025-12-11T00:00:00.000Z",
+    "source_url": "https://openai.com/index/ten-years",
+    "source_name": "OpenAI Blog",
+    "summary": "OpenAI reflects on ten years of progress, from early research breakthroughs to widely used AI systems that reshaped what’s possible. We share lessons from the past decade and why we remain optimistic about building AGI that benefits all of ",
+    "content_html": "<p>OpenAI reflects on ten years of progress, from early research breakthroughs to widely used AI systems that reshaped what’s possible。</p><p>We share lessons from the past decade and why we remain optimistic about building AGI that benefits all of humanity。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-06T09:00:00+09:00"
+  },
+  {
+    "id": "20251211-1yvr",
+    "status": "draft",
+    "title": "Introducing GPT-5.2",
+    "category": "product",
+    "tags": [
+      "ChatGPT",
+      "OpenAI",
+      "エージェント"
+    ],
+    "created_at": "2025-12-11T00:00:00.000Z",
+    "source_url": "https://openai.com/index/introducing-gpt-5-2",
+    "source_name": "OpenAI Blog",
+    "summary": "GPT-5.2 is our most advanced frontier model for everyday professional work, with state-of-the-art reasoning, long-context understanding, coding, and vision. Use it in ChatGPT and the OpenAI API to power faster, more reliable agentic workflo",
+    "content_html": "<p>GPT-5。</p><p>2 is our most advanced frontier model for everyday professional work, with state-of-the-art reasoning, long-context understanding, coding, and vision。</p><p>Use it in ChatGPT and the OpenAI API to power faster, more reliable agentic workflows。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-04T09:00:00+09:00"
+  },
+  {
+    "id": "20251211-1tvh",
+    "status": "draft",
+    "title": "Increasing revenue 300% by bringing AI to SMBs",
+    "category": "frontier",
+    "tags": [
+      "ChatGPT",
+      "OpenAI"
+    ],
+    "created_at": "2025-12-11T00:00:00.000Z",
+    "source_url": "https://openai.com/index/podium",
+    "source_name": "OpenAI Blog",
+    "summary": "Discover how Podium used OpenAI’s GPT-5 to build “Jerry,” an AI teammate driving 300% growth and transforming how Main Street businesses serve customers.",
+    "content_html": "<p>Discover how Podium used OpenAI’s GPT-5 to build “Jerry,” an AI teammate driving 300% growth and transforming how Main Street businesses serve customers。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-04T18:00:00+09:00"
+  },
+  {
+    "id": "20251210-htbv",
+    "status": "draft",
+    "title": "Strengthening cyber resilience as AI capabilities advance",
+    "category": "issue",
+    "tags": [
+      "OpenAI"
+    ],
+    "created_at": "2025-12-10T12:00:00.000Z",
+    "source_url": "https://openai.com/index/strengthening-cyber-resilience",
+    "source_name": "OpenAI Blog",
+    "summary": "OpenAI is investing in stronger safeguards and defensive capabilities as AI models become more powerful in cybersecurity. We explain how we assess risk, limit misuse, and work with the security community to strengthen cyber resilience.",
+    "content_html": "<p>OpenAI is investing in stronger safeguards and defensive capabilities as AI models become more powerful in cybersecurity。</p><p>We explain how we assess risk, limit misuse, and work with the security community to strengthen cyber resilience。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-04T24:00:00+09:00"
+  },
+  {
+    "id": "20251210-11hl",
+    "status": "draft",
+    "title": "How Scout24 is building the next generation of real-estate search with AI",
+    "category": "frontier",
+    "tags": [
+      "ChatGPT"
+    ],
+    "created_at": "2025-12-09T16:00:00.000Z",
+    "source_url": "https://openai.com/index/scout24",
+    "source_name": "OpenAI Blog",
+    "summary": "Scout24 has created a GPT-5 powered conversational assistant that reimagines real-estate search, guiding users with clarifying questions, summaries, and tailored listing recommendations.",
+    "content_html": "<p>Scout24 has created a GPT-5 powered conversational assistant that reimagines real-estate search, guiding users with clarifying questions, summaries, and tailored listing recommendations。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-05T09:00:00+09:00"
+  },
+  {
+    "id": "20251209-1shn",
+    "status": "draft",
+    "title": "OpenAI co-founds Agentic AI Foundation, donates AGENTS.md",
+    "category": "frontier",
+    "tags": [
+      "OpenAI",
+      "エージェント"
+    ],
+    "created_at": "2025-12-09T09:00:00.000Z",
+    "source_url": "https://openai.com/index/agentic-ai-foundation",
+    "source_name": "OpenAI Blog",
+    "summary": "OpenAI co-founds the Agentic AI Foundation under the Linux Foundation and donates AGENTS.md to support open, interoperable standards for safe agentic AI.",
+    "content_html": "<p>OpenAI co-founds the Agentic AI Foundation under the Linux Foundation and donates AGENTS。</p><p>md to support open, interoperable standards for safe agentic AI。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-05T18:00:00+09:00"
+  },
+  {
+    "id": "20251209-1jzc",
+    "status": "draft",
+    "title": "Launching our first OpenAI Certifications courses",
+    "category": "product",
+    "tags": [
+      "OpenAI"
+    ],
+    "created_at": "2025-12-09T06:00:00.000Z",
+    "source_url": "https://openai.com/index/openai-certificate-courses",
+    "source_name": "OpenAI Blog",
+    "summary": "Learn how OpenAI’s new certifications and AI Foundations courses help people build real-world AI skills, boost career opportunities, and prepare for the future of work.",
+    "content_html": "<p>Learn how OpenAI’s new certifications and AI Foundations courses help people build real-world AI skills, boost career opportunities, and prepare for the future of work。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-05T24:00:00+09:00"
+  },
+  {
+    "id": "20251209-qdbq",
+    "status": "draft",
+    "title": "OpenAI appoints Denise Dresser as Chief Revenue Officer",
+    "category": "frontier",
+    "tags": [
+      "OpenAI"
+    ],
+    "created_at": "2025-12-09T00:00:00.000Z",
+    "source_url": "https://openai.com/index/openai-appoints-denise-dresser",
+    "source_name": "OpenAI Blog",
+    "summary": "Denise Dresser is joining as Chief Revenue Officer, overseeing OpenAI’s global revenue strategy across enterprise and customer success. She will help more businesses put AI to work in their day-to-day operations as OpenAI continues to scale",
+    "content_html": "<p>Denise Dresser is joining as Chief Revenue Officer, overseeing OpenAI’s global revenue strategy across enterprise and customer success。</p><p>She will help more businesses put AI to work in their day-to-day operations as OpenAI continues to scale。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-06T09:00:00+09:00"
+  },
+  {
+    "id": "20251209-1744",
+    "status": "draft",
+    "title": "Bringing powerful AI to millions across Europe with Deutsche Telekom",
+    "category": "frontier",
+    "tags": [
+      "ChatGPT",
+      "OpenAI"
+    ],
+    "created_at": "2025-12-09T00:00:00.000Z",
+    "source_url": "https://openai.com/index/deutsche-telekom-collaboration",
+    "source_name": "OpenAI Blog",
+    "summary": "OpenAI is collaborating with Deutsche Telekom to bring advanced, multilingual AI experiences to millions of people across Europe. ChatGPT Enterprise will also be deployed to help employees at Deutsche Telekom improve workflows and accelerat",
+    "content_html": "<p>OpenAI is collaborating with Deutsche Telekom to bring advanced, multilingual AI experiences to millions of people across Europe。</p><p>ChatGPT Enterprise will also be deployed to help employees at Deutsche Telekom improve workflows and accelerate innovation。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-04T09:00:00+09:00"
+  },
+  {
+    "id": "20251209-1guf",
+    "status": "draft",
+    "title": "Building AI fluency at scale with ChatGPT Enterprise",
+    "category": "regulation",
+    "tags": [
+      "ChatGPT",
+      "OpenAI"
+    ],
+    "created_at": "2025-12-09T00:00:00.000Z",
+    "source_url": "https://openai.com/index/commonwealth-bank-of-australia",
+    "source_name": "OpenAI Blog",
+    "summary": "Commonwealth Bank of Australia partners with OpenAI to roll out ChatGPT Enterprise to 50,000 employees, building AI fluency at scale to improve customer service and fraud response.",
+    "content_html": "<p>Commonwealth Bank of Australia partners with OpenAI to roll out ChatGPT Enterprise to 50,000 employees, building AI fluency at scale to improve customer service and fraud response。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 100,
+    "trend_score": 78,
+    "publish_at": "2026-01-04T18:00:00+09:00"
+  },
+  {
+    "id": "20251208-1h7j",
+    "status": "draft",
+    "title": "Instacart and OpenAI partner on AI shopping experiences",
+    "category": "frontier",
+    "tags": [
+      "OpenAI",
+      "ChatGPT"
+    ],
+    "created_at": "2025-12-08T06:00:00.000Z",
+    "source_url": "https://openai.com/index/instacart-partnership",
+    "source_name": "OpenAI Blog",
+    "summary": "OpenAI and Instacart are deepening their longstanding partnership by bringing the first fully integrated grocery shopping and Instant Checkout payment app to ChatGPT.",
+    "content_html": "<p>OpenAI and Instacart are deepening their longstanding partnership by bringing the first fully integrated grocery shopping and Instant Checkout payment app to ChatGPT。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-04T24:00:00+09:00"
+  },
+  {
+    "id": "20251208-h7tj",
+    "status": "draft",
+    "title": "The state of enterprise AI",
+    "category": "product",
+    "tags": [
+      "OpenAI"
+    ],
+    "created_at": "2025-12-08T04:00:00.000Z",
+    "source_url": "https://openai.com/index/the-state-of-enterprise-ai-2025-report",
+    "source_name": "OpenAI Blog",
+    "summary": "Key findings from OpenAI’s enterprise data show accelerating AI adoption, deeper integration, and measurable productivity gains across industries in 2025.",
+    "content_html": "<p>Key findings from OpenAI’s enterprise data show accelerating AI adoption, deeper integration, and measurable productivity gains across industries in 2025。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-05T09:00:00+09:00"
+  },
+  {
+    "id": "20251208-btj5",
+    "status": "draft",
+    "title": "How Virgin Atlantic uses AI to enhance every step of travel",
+    "category": "frontier",
+    "tags": [],
+    "created_at": "2025-12-08T00:00:00.000Z",
+    "source_url": "https://openai.com/index/virgin-atlantic-oliver-byers",
+    "source_name": "OpenAI Blog",
+    "summary": "Virgin Atlantic CFO Oliver Byers shares how the airline is using AI to speed up development, improve decision-making, and elevate customer experience.",
+    "content_html": "<p>Virgin Atlantic CFO Oliver Byers shares how the airline is using AI to speed up development, improve decision-making, and elevate customer experience。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-05T18:00:00+09:00"
+  },
+  {
+    "id": "20251205-iw3j",
+    "status": "draft",
+    "title": "Introducing OpenAI for Australia",
+    "category": "product",
+    "tags": [
+      "OpenAI"
+    ],
+    "created_at": "2025-12-04T19:00:00.000Z",
+    "source_url": "https://openai.com/global-affairs/openai-for-australia",
+    "source_name": "OpenAI Blog",
+    "summary": "OpenAI is launching OpenAI for Australia to build sovereign AI infrastructure, upskill more than 1.5 million workers, and accelerate innovation across the country’s growing AI ecosystem.",
+    "content_html": "<p>OpenAI is launching OpenAI for Australia to build sovereign AI infrastructure, upskill more than 1。</p><p>5 million workers, and accelerate innovation across the country’s growing AI ecosystem。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-05T24:00:00+09:00"
+  },
+  {
+    "id": "20251203-1rxx",
+    "status": "draft",
+    "title": "How confessions can keep language models honest",
+    "category": "research",
+    "tags": [
+      "OpenAI"
+    ],
+    "created_at": "2025-12-03T10:00:00.000Z",
+    "source_url": "https://openai.com/index/how-confessions-can-keep-language-models-honest",
+    "source_name": "OpenAI Blog",
+    "summary": "OpenAI researchers are testing “confessions,” a method that trains models to admit when they make mistakes or act undesirably, helping improve AI honesty, transparency, and trust in model outputs.",
+    "content_html": "<p>OpenAI researchers are testing “confessions,” a method that trains models to admit when they make mistakes or act undesirably, helping improve AI honesty, transparency, and trust in model outputs。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-06T09:00:00+09:00"
+  },
+  {
+    "id": "20251203-1emm",
+    "status": "draft",
+    "title": "OpenAI to acquire Neptune",
+    "category": "research",
+    "tags": [
+      "OpenAI"
+    ],
+    "created_at": "2025-12-03T10:00:00.000Z",
+    "source_url": "https://openai.com/index/openai-to-acquire-neptune",
+    "source_name": "OpenAI Blog",
+    "summary": "OpenAI is acquiring Neptune to deepen visibility into model behavior and strengthen the tools researchers use to track experiments and monitor training.",
+    "content_html": "<p>OpenAI is acquiring Neptune to deepen visibility into model behavior and strengthen the tools researchers use to track experiments and monitor training。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-04T09:00:00+09:00"
+  },
+  {
+    "id": "20251203-agib",
+    "status": "draft",
+    "title": "Announcing the initial People-First AI Fund grantees",
+    "category": "frontier",
+    "tags": [
+      "OpenAI"
+    ],
+    "created_at": "2025-12-03T08:00:00.000Z",
+    "source_url": "https://openai.com/index/people-first-ai-fund-grantees",
+    "source_name": "OpenAI Blog",
+    "summary": "The OpenAI Foundation announces the initial recipients of the People-First AI Fund, awarding $40.5M in unrestricted grants to 208 nonprofits supporting community innovation and opportunity.",
+    "content_html": "<p>The OpenAI Foundation announces the initial recipients of the People-First AI Fund, awarding $40。</p><p>5M in unrestricted grants to 208 nonprofits supporting community innovation and opportunity。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-04T18:00:00+09:00"
+  },
+  {
+    "id": "20251202-107n",
+    "status": "draft",
+    "title": "Inside Mirakl's agentic commerce vision",
+    "category": "frontier",
+    "tags": [
+      "エージェント",
+      "ChatGPT"
+    ],
+    "created_at": "2025-12-01T22:00:00.000Z",
+    "source_url": "https://openai.com/index/mirakl",
+    "source_name": "OpenAI Blog",
+    "summary": "Mirakl is redefining commerce through AI agents and ChatGPT Enterprise—achieving faster documentation, smarter customer support, and building toward agent-native commerce with Mirakl Nexus.",
+    "content_html": "<p>Mirakl is redefining commerce through AI agents and ChatGPT Enterprise—achieving faster documentation, smarter customer support, and building toward agent-native commerce with Mirakl Nexus。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-04T24:00:00+09:00"
+  },
+  {
+    "id": "20251201-6r5q",
+    "status": "draft",
+    "title": "Funding grants for new research into AI and mental health",
+    "category": "research",
+    "tags": [
+      "OpenAI",
+      "安全"
+    ],
+    "created_at": "2025-12-01T12:00:00.000Z",
+    "source_url": "https://openai.com/index/ai-mental-health-research-grants",
+    "source_name": "OpenAI Blog",
+    "summary": "OpenAI is awarding up to $2 million in grants for research at the intersection of AI and mental health. The program supports projects that study real-world risks, benefits, and applications to improve safety and well-being.",
+    "content_html": "<p>OpenAI is awarding up to $2 million in grants for research at the intersection of AI and mental health。</p><p>The program supports projects that study real-world risks, benefits, and applications to improve safety and well-being。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-05T09:00:00+09:00"
+  },
+  {
+    "id": "20251201-1two",
+    "status": "draft",
+    "title": "OpenAI and NORAD team up to bring new magic to “NORAD Tracks Santa”",
+    "category": "frontier",
+    "tags": [
+      "OpenAI",
+      "ChatGPT"
+    ],
+    "created_at": "2025-12-01T06:00:00.000Z",
+    "source_url": "https://openai.com/index/norad-holiday-collaboration",
+    "source_name": "OpenAI Blog",
+    "summary": "OpenAI and NORAD are bringing new magic to “NORAD Tracks Santa” with three ChatGPT holiday tools that let families create festive elves, toy coloring pages, and custom Christmas stories.",
+    "content_html": "<p>OpenAI and NORAD are bringing new magic to “NORAD Tracks Santa” with three ChatGPT holiday tools that let families create festive elves, toy coloring pages, and custom Christmas stories。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-05T18:00:00+09:00"
+  },
+  {
+    "id": "20251201-1jdn",
+    "status": "draft",
+    "title": "OpenAI takes an ownership stake in Thrive Holdings to accelerate enterprise AI adoption",
+    "category": "research",
+    "tags": [
+      "OpenAI"
+    ],
+    "created_at": "2025-12-01T05:00:00.000Z",
+    "source_url": "https://openai.com/index/thrive-holdings",
+    "source_name": "OpenAI Blog",
+    "summary": "OpenAI takes an ownership stake in Thrive Holdings to accelerate enterprise AI adoption, embedding frontier research and engineering directly into accounting and IT services to boost speed, accuracy, and efficiency while creating a scalable",
+    "content_html": "<p>OpenAI takes an ownership stake in Thrive Holdings to accelerate enterprise AI adoption, embedding frontier research and engineering directly into accounting and IT services to boost speed, accuracy, and efficiency while creating a scalable model for industry-wide transformation。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-05T24:00:00+09:00"
+  },
+  {
+    "id": "20251201-ovsp",
+    "status": "draft",
+    "title": "Accenture and OpenAI accelerate enterprise AI success",
+    "category": "frontier",
+    "tags": [
+      "OpenAI",
+      "エージェント"
+    ],
+    "created_at": "2025-12-01T05:00:00.000Z",
+    "source_url": "https://openai.com/index/accenture-partnership",
+    "source_name": "OpenAI Blog",
+    "summary": "Accenture and OpenAI are collaborating to help enterprises bring agentic AI capabilities into the core of their business and unlock new levels of growth.",
+    "content_html": "<p>Accenture and OpenAI are collaborating to help enterprises bring agentic AI capabilities into the core of their business and unlock new levels of growth。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-06T09:00:00+09:00"
+  },
+  {
+    "id": "20251127-6bll",
+    "status": "draft",
+    "title": "Mixpanel security incident: what OpenAI users need to know",
+    "category": "incident",
+    "tags": [
+      "OpenAI"
+    ],
+    "created_at": "2025-11-26T19:00:00.000Z",
+    "source_url": "https://openai.com/index/mixpanel-incident",
+    "source_name": "OpenAI Blog",
+    "summary": "OpenAI shares details about a Mixpanel security incident involving limited API analytics data. No API content, credentials, or payment details were exposed. Learn what happened and how we’re protecting users.",
+    "content_html": "<p>OpenAI shares details about a Mixpanel security incident involving limited API analytics data。</p><p>No API content, credentials, or payment details were exposed。</p><p>Learn what happened and how we’re protecting users。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 100,
+    "trend_score": 78,
+    "publish_at": "2026-01-04T09:00:00+09:00"
+  },
+  {
+    "id": "20251126-i7on",
+    "status": "draft",
+    "title": "Expanding data residency access to business customers worldwide",
+    "category": "product",
+    "tags": [
+      "ChatGPT",
+      "OpenAI"
+    ],
+    "created_at": "2025-11-25T22:00:00.000Z",
+    "source_url": "https://openai.com/index/expanding-data-residency-access-to-business-customers-worldwide",
+    "source_name": "OpenAI Blog",
+    "summary": "OpenAI expands data residency for ChatGPT Enterprise, ChatGPT Edu, and the API Platform, enabling eligible customers to store data at rest in-region.",
+    "content_html": "<p>OpenAI expands data residency for ChatGPT Enterprise, ChatGPT Edu, and the API Platform, enabling eligible customers to store data at rest in-region。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-04T18:00:00+09:00"
+  },
+  {
+    "id": "20251125-1ssg",
+    "status": "draft",
+    "title": "Our approach to mental health-related litigation",
+    "category": "issue",
+    "tags": [
+      "ChatGPT",
+      "安全"
+    ],
+    "created_at": "2025-11-25T12:00:00.000Z",
+    "source_url": "https://openai.com/index/mental-health-litigation-approach",
+    "source_name": "OpenAI Blog",
+    "summary": "We’re sharing our approach to mental health-related litigation. O handle sensitive cases with care, transparency, and respect while continuing to strengthen safety and support in ChatGPT.",
+    "content_html": "<p>We’re sharing our approach to mental health-related litigation。</p><p>O handle sensitive cases with care, transparency, and respect while continuing to strengthen safety and support in ChatGPT。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-04T24:00:00+09:00"
+  },
+  {
+    "id": "20251125-mt7u",
+    "status": "draft",
+    "title": "Inside JetBrains—the company reshaping how the world writes code",
+    "category": "product",
+    "tags": [
+      "ChatGPT"
+    ],
+    "created_at": "2025-11-25T00:00:00.000Z",
+    "source_url": "https://openai.com/index/jetbrains-2025",
+    "source_name": "OpenAI Blog",
+    "summary": "JetBrains is integrating GPT-5 across its coding tools, helping millions of developers design, reason, and build software faster.",
+    "content_html": "<p>JetBrains is integrating GPT-5 across its coding tools, helping millions of developers design, reason, and build software faster。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-05T09:00:00+09:00"
+  },
+  {
+    "id": "20251124-1i0v",
+    "status": "draft",
+    "title": "GPT-5 and the future of mathematical discovery",
+    "category": "frontier",
+    "tags": [
+      "ChatGPT"
+    ],
+    "created_at": "2025-11-24T00:00:00.000Z",
+    "source_url": "https://openai.com/index/gpt-5-mathematical-discovery",
+    "source_name": "OpenAI Blog",
+    "summary": "UCLA Professor Ernest Ryu and GPT-5 solved a key question in optimization theory, showcasing AI’s role in accelerating mathematical discovery.",
+    "content_html": "<p>UCLA Professor Ernest Ryu and GPT-5 solved a key question in optimization theory, showcasing AI’s role in accelerating mathematical discovery。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-05T18:00:00+09:00"
+  },
+  {
+    "id": "20251124-bltm",
+    "status": "draft",
+    "title": "Introducing shopping research in ChatGPT",
+    "category": "research",
+    "tags": [
+      "ChatGPT"
+    ],
+    "created_at": "2025-11-24T00:00:00.000Z",
+    "source_url": "https://openai.com/index/chatgpt-shopping-research",
+    "source_name": "OpenAI Blog",
+    "summary": "Shopping research in ChatGPT helps you explore, compare, and discover products with personalized buyer’s guides that simplify decision-making",
+    "content_html": "<p>Shopping research in ChatGPT helps you explore, compare, and discover products with personalized buyer’s guides that simplify decision-making。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-05T24:00:00+09:00"
+  },
+  {
+    "id": "20251120-1rdv",
+    "status": "draft",
+    "title": "OpenAI and Foxconn collaborate to strengthen U.S. manufacturing across the AI supply chain",
+    "category": "frontier",
+    "tags": [
+      "OpenAI"
+    ],
+    "created_at": "2025-11-20T14:50:00.000Z",
+    "source_url": "https://openai.com/index/openai-and-foxconn-collaborate",
+    "source_name": "OpenAI Blog",
+    "summary": "OpenAI and Foxconn are collaborating to design and manufacture next-generation AI infrastructure hardware in the U.S. The partnership will develop multiple generations of data-center systems, strengthen U.S. supply chains, and build key com",
+    "content_html": "<p>OpenAI and Foxconn are collaborating to design and manufacture next-generation AI infrastructure hardware in the U。</p><p>S。</p><p>The partnership will develop multiple generations of data-center systems, strengthen U。</p><p>S。</p><p>supply chains, and build key components domestically to accelerate advanced AI infrastructure。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-06T09:00:00+09:00"
+  },
+  {
+    "id": "20251120-19q7",
+    "status": "draft",
+    "title": "Helping 1,000 small businesses build with AI",
+    "category": "frontier",
+    "tags": [
+      "OpenAI"
+    ],
+    "created_at": "2025-11-20T06:00:00.000Z",
+    "source_url": "https://openai.com/index/small-business-ai-jam",
+    "source_name": "OpenAI Blog",
+    "summary": "OpenAI is partnering with DoorDash, SCORE, and local organizations to help 1,000 small businesses build with AI. The Small Business AI Jam gives Main Street business owners hands-on tools and training to compete and grow.",
+    "content_html": "<p>OpenAI is partnering with DoorDash, SCORE, and local organizations to help 1,000 small businesses build with AI。</p><p>The Small Business AI Jam gives Main Street business owners hands-on tools and training to compete and grow。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-04T09:00:00+09:00"
+  },
+  {
+    "id": "20251120-fl62",
+    "status": "draft",
+    "title": "Early experiments in accelerating science with GPT-5",
+    "category": "research",
+    "tags": [
+      "ChatGPT",
+      "OpenAI"
+    ],
+    "created_at": "2025-11-20T00:00:00.000Z",
+    "source_url": "https://openai.com/index/accelerating-science-gpt-5",
+    "source_name": "OpenAI Blog",
+    "summary": "OpenAI introduces the first research cases showing how GPT-5 accelerates scientific progress across math, physics, biology, and computer science. Explore how AI and researchers collaborate to generate proofs, uncover new insights, and resha",
+    "content_html": "<p>OpenAI introduces the first research cases showing how GPT-5 accelerates scientific progress across math, physics, biology, and computer science。</p><p>Explore how AI and researchers collaborate to generate proofs, uncover new insights, and reshape the pace of discovery。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-04T18:00:00+09:00"
+  },
+  {
+    "id": "20251119-hzhf",
+    "status": "draft",
+    "title": "Strengthening our safety ecosystem with external testing",
+    "category": "frontier",
+    "tags": [
+      "安全",
+      "OpenAI"
+    ],
+    "created_at": "2025-11-19T12:00:00.000Z",
+    "source_url": "https://openai.com/index/strengthening-safety-with-external-testing",
+    "source_name": "OpenAI Blog",
+    "summary": "OpenAI works with independent experts to evaluate frontier AI systems. Third-party testing strengthens safety, validates safeguards, and increases transparency in how we assess model capabilities and risks.",
+    "content_html": "<p>OpenAI works with independent experts to evaluate frontier AI systems。</p><p>Third-party testing strengthens safety, validates safeguards, and increases transparency in how we assess model capabilities and risks。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-04T24:00:00+09:00"
+  },
+  {
+    "id": "20251119-93k2",
+    "status": "draft",
+    "title": "How evals drive the next chapter in AI for businesses",
+    "category": "product",
+    "tags": [],
+    "created_at": "2025-11-19T11:00:00.000Z",
+    "source_url": "https://openai.com/index/evals-drive-next-chapter-of-ai",
+    "source_name": "OpenAI Blog",
+    "summary": "Learn how evals help businesses define, measure, and improve AI performance—reducing risk, boosting productivity, and driving strategic advantage.",
+    "content_html": "<p>Learn how evals help businesses define, measure, and improve AI performance—reducing risk, boosting productivity, and driving strategic advantage。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-05T09:00:00+09:00"
+  },
+  {
+    "id": "20251119-1q7h",
+    "status": "draft",
+    "title": "OpenAI and Target team up on new AI-powered experiences",
+    "category": "product",
+    "tags": [
+      "OpenAI",
+      "ChatGPT"
+    ],
+    "created_at": "2025-11-19T06:00:00.000Z",
+    "source_url": "https://openai.com/index/target-partnership",
+    "source_name": "OpenAI Blog",
+    "summary": "OpenAI and Target are partnering to bring a new Target app to ChatGPT, offering personalized shopping and faster checkout. Target will also expand its use of ChatGPT Enterprise to boost productivity and guest experiences.",
+    "content_html": "<p>OpenAI and Target are partnering to bring a new Target app to ChatGPT, offering personalized shopping and faster checkout。</p><p>Target will also expand its use of ChatGPT Enterprise to boost productivity and guest experiences。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-05T18:00:00+09:00"
+  },
+  {
+    "id": "20251119-fod1",
+    "status": "draft",
+    "title": "A free version of ChatGPT built for teachers",
+    "category": "frontier",
+    "tags": [
+      "ChatGPT"
+    ],
+    "created_at": "2025-11-19T00:00:00.000Z",
+    "source_url": "https://openai.com/index/chatgpt-for-teachers",
+    "source_name": "OpenAI Blog",
+    "summary": "ChatGPT for Teachers is a secure workspace with education‑grade privacy and admin controls. Free for verified U.S. K–12 educators through June 2027.",
+    "content_html": "<p>ChatGPT for Teachers is a secure workspace with education‑grade privacy and admin controls。</p><p>Free for verified U。</p><p>S。</p><p>K–12 educators through June 2027。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-05T24:00:00+09:00"
+  },
+  {
+    "id": "20251119-gtg9",
+    "status": "draft",
+    "title": "GPT-5.1-Codex-Max System Card",
+    "category": "product",
+    "tags": [
+      "ChatGPT",
+      "エージェント",
+      "安全"
+    ],
+    "created_at": "2025-11-19T00:00:00.000Z",
+    "source_url": "https://openai.com/index/gpt-5-1-codex-max-system-card",
+    "source_name": "OpenAI Blog",
+    "summary": "This system card outlines the comprehensive safety measures implemented for GPT‑5.1-CodexMax. It details both model-level mitigations, such as specialized safety training for harmful tasks and prompt injections, and product-level mitigation",
+    "content_html": "<p>This system card outlines the comprehensive safety measures implemented for GPT‑5。</p><p>1-CodexMax。</p><p>It details both model-level mitigations, such as specialized safety training for harmful tasks and prompt injections, and product-level mitigations like agent sandboxing and configurable network access。</p>",
+    "editor_comment": "今後の続報や現場の反応に注目です。",
+    "impact": 97,
+    "trend_score": 78,
+    "publish_at": "2026-01-06T09:00:00+09:00"
   }
 ]

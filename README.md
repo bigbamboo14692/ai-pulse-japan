@@ -32,6 +32,22 @@ The front renders from a JSON feed so it can connect to any backend later.
 - `data/articles.json` is used when served via HTTP.
 - When opened as a file, the app falls back to built-in demo data.
 
+## Draft ingest (half-auto)
+Create draft articles from RSS feeds and manual URLs.
+
+```
+npm run ingest
+```
+
+Manual URL input:
+```
+node scripts/ingest.mjs --url "https://example.com" --title "Title" --source "Site Name"
+```
+
+Optional AI summary:
+- set `OPENAI_API_KEY` and `OPENAI_MODEL` before running.
+- drafts are saved with `status: "draft"` and require manual publish.
+
 ## Admin (future)
 - Draft queue
 - Source input + AI formatting

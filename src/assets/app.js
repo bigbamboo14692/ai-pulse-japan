@@ -1,6 +1,13 @@
 const CATEGORY_LABELS = {
-  model: "モデル",
+  research: "研究",
   product: "プロダクト",
+  regulation: "規制",
+  incident: "事故",
+  frontier: "最先端",
+  issue: "問題",
+  trend: "話題",
+  economy: "経済影響",
+  model: "モデル",
   usecase: "活用"
 };
 const CATEGORY_SLUGS = Object.fromEntries(
@@ -8,11 +15,16 @@ const CATEGORY_SLUGS = Object.fromEntries(
 );
 
 const CATEGORY_PALETTE = {
-  モデル: ["#4cc9f0", "#4361ee"],
+  研究: ["#5fa8d3", "#3a86ff"],
   プロダクト: ["#2cf5a0", "#00f5d4"],
-  活用: ["#ffd166", "#ff7a00"],
-  運用: ["#b5179e", "#7209b7"],
-  政策: ["#f72585", "#ff4d6d"]
+  規制: ["#f72585", "#ff4d6d"],
+  事故: ["#ff9f1c", "#ff6b6b"],
+  最先端: ["#4cc9f0", "#4361ee"],
+  問題: ["#8338ec", "#5a189a"],
+  話題: ["#ffd166", "#ff7a00"],
+  経済影響: ["#80ed99", "#2a9d8f"],
+  モデル: ["#4cc9f0", "#4361ee"],
+  活用: ["#ffd166", "#ff7a00"]
 };
 
 const DATA_URL = "/data/articles.json";
@@ -20,7 +32,7 @@ const PREFERENCES_KEY = "site-preferences";
 const DEFAULT_PREFERENCES = {
   theme: "sand",
   fontSize: "md",
-  preferredCategories: ["モデル", "政策"],
+  preferredCategories: ["研究", "プロダクト"],
   useFocus: true
 };
 

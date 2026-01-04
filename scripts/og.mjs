@@ -20,12 +20,16 @@ const W = 1200;
 const H = 630;
 
 const CATEGORY_VISUAL = {
-  "ai-society": "job_loss",
-  "ai-regulation": "regulation",
-  "ai-tech": "breakthrough",
-  "ai-vs": "vs",
-  "ai-business": "business",
-  "ai-incident": "alert"
+  research: "breakthrough",
+  product: "business",
+  regulation: "regulation",
+  incident: "alert",
+  frontier: "breakthrough",
+  issue: "vs",
+  trend: "breakthrough",
+  economy: "business",
+  model: "breakthrough",
+  usecase: "business"
 };
 
 const TITLE_RULES = [
